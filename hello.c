@@ -1,5 +1,5 @@
 #include <stdio.h>
 int main(void) {
-    printf("Hello, Git!\n");
+    printf("Hello, Augustine!\n");
     return 0;
 }
